@@ -1,0 +1,27 @@
+[
+  {
+    "date": "2026-12-03",
+    "format": "reel",
+    "topic": "puzzle-level-design"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "carousel",
+    "topic": "chain-reaction-physics"
+  },
+  {
+    "date": "2026-12-05",
+    "format": "reel",
+    "topic": "testing-physics-bug"
+  },
+  {
+    "date": "2026-12-07",
+    "format": "carousel",
+    "topic": "puzzle-chain-reactions"
+  },
+  {
+    "date": "2026-12-08",
+    "format": "question",
+    "topic": "gaming-session-length"
+  }
+]
