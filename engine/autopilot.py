@@ -291,18 +291,21 @@ def main() -> int:
     start_idx = len(hist)
     formats = [FORMAT_CYCLE[(start_idx + i) % len(FORMAT_CYCLE)] for i in range(len(missing))]
     log(f"Planning {len(missing)} new pieces: {formats}")
-    try:
-        items = plan(formats, perf)
-    except AIError as e:
-        log("Planning failed (will retry tomorrow):", e)
-        return 0
-
-    made = 0
-    for when, fmt, item in zip(missing, formats, items):
+    made, errors = 0, []
+    for when, fmt in zip(missing, formats):
+        try:
+            item = plan([fmt], perf)[0]
+        except AIError as e:
+            log(f"Planning failed for {fmt}: {e}")
+            errors.append(f"plan {fmt}: {e}")
+            if "key problem" in str(e) or "missing" in str(e):
+                break
+            continue
         try:
             media_type, files = render(item, path("media"))
         except Exception as e:  # noqa: BLE001
             log(f"Render failed for {fmt}: {e}")
+            errors.append(f"render {fmt}: {e}")
             continue
         pid = "a" + now().strftime("%Y%m%d%H%M%S") + uuid.uuid4().hex[:4]
         write_json(path("queue", f"{pid}.json"), {
@@ -314,10 +317,11 @@ def main() -> int:
         hist.append({"date": when.astimezone(IST).strftime("%Y-%m-%d"), "format": item.get("format"),
                      "topic": _clean(item.get("topic") or item.get("title"), 80)})
         made += 1
+        write_json(path("state", "history.json"), hist[-200:])
         log(f"Queued {media_type} for {when.astimezone(IST):%a %d %b %H:%M} IST — {item.get('topic')}")
-    write_json(path("state", "history.json"), hist[-200:])
-    log(f"Done: {made} new pieces")
-    return 0
+    write_json(path("state", "last_run.json"), {"at": iso(now()), "created": made, "errors": errors[:5]})
+    log(f"Done: {made} new pieces, {len(errors)} errors")
+    return 0 if made or not errors else 1  # red run in Actions if nothing could be created
 
 
 if __name__ == "__main__":

@@ -85,19 +85,20 @@ class AIError(Exception):
     pass
 
 
-def gemini_json(system: str, prompt: str, max_tokens: int = 8000):
+def gemini_json(system: str, prompt: str, max_tokens: int = 16000):
     """Ask Gemini for JSON. Falls back to Flash-Lite when Flash's free quota is used up."""
-    key = os.environ.get("GEMINI_API_KEY", "")
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
-        raise AIError("GEMINI_API_KEY secret missing")
-    body = json.dumps({
-        "systemInstruction": {"parts": [{"text": system}]},
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.95,
-                             "responseMimeType": "application/json"},
-    }).encode()
+        raise AIError("GEMINI_API_KEY secret missing in GitHub repo secrets")
     last = "unknown error"
     for model in ("gemini-2.5-flash", "gemini-2.5-flash-lite"):
+        cfg = {"maxOutputTokens": max_tokens, "temperature": 0.95, "responseMimeType": "application/json",
+               "thinkingConfig": {"thinkingBudget": 0}}  # thinking would eat the output budget
+        body = json.dumps({
+            "systemInstruction": {"parts": [{"text": system}]},
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": cfg,
+        }).encode()
         for attempt in range(2):
             url = (f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?"
                    + urllib.parse.urlencode({"key": key}))
@@ -105,14 +106,25 @@ def gemini_json(system: str, prompt: str, max_tokens: int = 8000):
             try:
                 with urllib.request.urlopen(req, timeout=180) as r:
                     data = json.loads(r.read().decode())
-                text = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+                cand = data["candidates"][0]
+                text = "".join(p.get("text", "") for p in cand["content"]["parts"])
+                text = text.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
                 return json.loads(text)
             except urllib.error.HTTPError as e:
-                last = f"{model} HTTP {e.code}: {e.read().decode(errors='replace')[:200]}"
+                last = f"{model} HTTP {e.code}: {e.read().decode(errors='replace')[:300]}"
+                log("Gemini error:", last)
+                if e.code in (400, 401, 403):
+                    raise AIError(f"Gemini key problem: {last}") from None
                 if e.code in (429, 503):
                     break  # quota/overload -> next model
                 time.sleep(5)
             except (KeyError, IndexError, ValueError) as e:
-                last = f"{model} bad response: {e}"
+                reason = ""
+                try:
+                    reason = data["candidates"][0].get("finishReason", "")  # noqa: F821
+                except Exception:  # noqa: BLE001
+                    pass
+                last = f"{model} bad response ({reason}): {e}"
+                log("Gemini error:", last)
                 time.sleep(3)
     raise AIError(last)
