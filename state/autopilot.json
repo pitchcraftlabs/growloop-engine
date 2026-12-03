@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "posts_per_week": 5,
+  "post_time_ist": "19:30",
+  "days": ["Mon", "Tue", "Thu", "Fri", "Sat"],
+  "voiceover": true
+}
