@@ -1,0 +1,54 @@
+name: GrowLoop Autopilot
+
+on:
+  schedule:
+    - cron: "17 2 * * *"     # daily ~07:47 IST: track growth + plan/create the next 7 days
+  workflow_dispatch:
+
+concurrency:
+  group: growloop-engine
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools (free)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-jetbrains-mono > /dev/null
+          pip install --quiet pillow numpy edge-tts
+
+      - name: Track growth + create content
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 engine/autopilot.py
+
+      - name: Save new content
+        id: save
+        run: |
+          git config user.name "growloop-engine"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "changed=0" >> $GITHUB_OUTPUT; exit 0; fi
+          git commit -m "autopilot: new content"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && echo "changed=1" >> $GITHUB_OUTPUT && exit 0
+            sleep 5
+          done
+          exit 1
+
+      - name: Publish media to GitHub Pages
+        if: steps.save.outputs.changed == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || echo "Pages build request skipped"
