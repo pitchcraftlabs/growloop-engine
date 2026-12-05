@@ -23,5 +23,20 @@
     "date": "2026-12-08",
     "format": "question",
     "topic": "gaming-session-length"
+  },
+  {
+    "date": "2026-12-08",
+    "format": "reel",
+    "topic": "android-ram-myth"
+  },
+  {
+    "date": "2026-12-10",
+    "format": "carousel",
+    "topic": "sketchy-game-permissions"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "reel",
+    "topic": "physics-racing-throttle"
   }
 ]
