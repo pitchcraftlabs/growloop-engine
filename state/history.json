@@ -38,5 +38,10 @@
     "date": "2026-12-11",
     "format": "reel",
     "topic": "physics-racing-throttle"
+  },
+  {
+    "date": "2026-12-12",
+    "format": "carousel",
+    "topic": "fix-budget-gaming-lag"
   }
 ]
