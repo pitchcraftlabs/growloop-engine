@@ -11,12 +11,13 @@
   ],
   "caption": "Stuck on a tricky puzzle level? Here is how to think like a level designer.\n\nMastering chain reactions is all about patience and finding the anchor piece.\n\nTry these tips in Spark Chain, our upcoming puzzle game featuring hand-tuned levels and offline play.\n\nWant to join the closed beta? Drop your Gmail at the link in bio.\n\n#puzzlegames #mobilegaming #indiegamedev #androidgames",
   "share_to_feed": true,
-  "scheduled_at": "2026-12-07T14:00:00Z",
+  "scheduled_at": "2026-12-07T14:33:52Z",
   "status": "QUEUED",
-  "attempts": 0,
+  "attempts": 1,
   "created_at": "2026-12-03T09:22:41Z",
   "source": "autopilot",
   "format": "carousel",
   "topic": "puzzle-chain-reactions",
-  "pillar": "Gamer tips & tricks"
+  "pillar": "Gamer tips & tricks",
+  "error": "Malformed access token (code 190)"
 }
