@@ -1,16 +1,20 @@
 {
-    "id": "a202612030922288438",
-    "media_type": "REELS",
-    "media_files": [
-        "9f65a41bf16d.mp4"
-    ],
-    "caption": "Physics engines are both our best friend and our worst enemy. \n\nBuilding Hill Rush means finding that perfect balance between reality and fun. We're manually tuning every slope so the handling feels right on any phone. \n\nWant to help us break things? \n\nSign up for our beta via the link in our bio. 🎮\n\n#indiegamedev #mobilegaming #hillrush #gamedev",
-    "share_to_feed": true,
-    "scheduled_at": "2026-12-08T05:06:35Z",
-    "status": "QUEUED",
-    "attempts": 0,
-    "created_at": "2026-12-03T09:22:28Z",
-    "source": "autopilot",
-    "format": "reel",
-    "topic": "testing-physics-bug"
+  "id": "a202612030922288438",
+  "media_type": "REELS",
+  "media_files": [
+    "9f65a41bf16d.mp4"
+  ],
+  "caption": "Physics engines are both our best friend and our worst enemy. \n\nBuilding Hill Rush means finding that perfect balance between reality and fun. We're manually tuning every slope so the handling feels right on any phone. \n\nWant to help us break things? \n\nSign up for our beta via the link in our bio. 🎮\n\n#indiegamedev #mobilegaming #hillrush #gamedev",
+  "share_to_feed": true,
+  "scheduled_at": "2026-12-08T05:06:35Z",
+  "status": "PUBLISHED",
+  "attempts": 1,
+  "created_at": "2026-12-03T09:22:28Z",
+  "source": "autopilot",
+  "format": "reel",
+  "topic": "testing-physics-bug",
+  "ig_media_id": "18197927056398324",
+  "permalink": "https://www.instagram.com/reel/DgrRtYlgc_J/",
+  "published_at": "2026-12-08T05:42:01Z",
+  "error": null
 }
