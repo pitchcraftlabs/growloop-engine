@@ -276,7 +276,11 @@ def render(item: dict, media_dir: str) -> tuple[str, list[str]]:
 
 def main() -> int:
     s = settings()
-    perf = track_growth() if os.environ.get("IG_ACCESS_TOKEN") else []
+    try:
+        perf = track_growth() if os.environ.get("IG_ACCESS_TOKEN") else []
+    except Exception as e:  # noqa: BLE001
+        log("Growth tracking skipped:", e)
+        perf = []
     if not s.get("enabled", True):
         log("Autopilot is OFF (state/autopilot.json) — only growth tracked")
         return 0
@@ -295,7 +299,7 @@ def main() -> int:
     for when, fmt in zip(missing, formats):
         try:
             item = plan([fmt], perf)[0]
-        except AIError as e:
+        except Exception as e:  # noqa: BLE001  (AI error, timeout, bad JSON...)
             log(f"Planning failed for {fmt}: {e}")
             errors.append(f"plan {fmt}: {e}")
             if "key problem" in str(e) or "missing" in str(e):

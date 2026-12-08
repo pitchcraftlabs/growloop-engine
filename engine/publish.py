@@ -17,8 +17,11 @@ import urllib.request
 
 API_VERSION = os.environ.get("IG_API_VERSION", "v24.0")
 GRAPH = os.environ.get("GRAPH_BASE", f"https://graph.facebook.com/{API_VERSION}")
-TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
-IG_USER_ID = os.environ.get("IG_USER_ID", "")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import clean_token, describe_token  # noqa: E402
+
+TOKEN = clean_token(os.environ.get("IG_ACCESS_TOKEN"))
+IG_USER_ID = "".join((os.environ.get("IG_USER_ID") or "").split())
 REPO = os.environ.get("GITHUB_REPOSITORY", "")  # owner/name, set by GitHub
 ROOT = os.environ.get("ENGINE_ROOT", os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -98,6 +101,8 @@ def graph(method: str, path: str, **params) -> dict:
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.loads(r.read().decode())
+    except (TimeoutError, ConnectionError) as e:
+        raise IGError(f"Instagram timeout: {e}") from None
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
         try:
@@ -106,6 +111,8 @@ def graph(method: str, path: str, **params) -> dict:
             raise IGError(f"{msg} (code {err.get('code')})") from None
         except ValueError:
             raise IGError(f"HTTP {e.code}: {body[:300]}") from None
+    except (urllib.error.URLError, OSError) as e:
+        raise IGError(f"Instagram not reachable: {e}") from None
 
 
 def wait_container(cid: str, timeout_s: int = 600) -> None:
@@ -202,6 +209,7 @@ def main() -> int:
     if not TOKEN or not IG_USER_ID:
         log("ERROR: IG_ACCESS_TOKEN / IG_USER_ID secrets missing")
         return 1
+    log("Token check:", describe_token(os.environ.get("IG_ACCESS_TOKEN")))
     queue = load_queue()
     t_now = now()
     published_24h = sum(
@@ -234,6 +242,13 @@ def main() -> int:
             log(f"Post {post.get('id')} published -> {link or media_id}")
         except Exception as e:  # noqa: BLE001
             post["error"] = str(e)[:800]
+            if "code 190" in str(e) or "access token" in str(e).lower():
+                post["attempts"] -= 1  # account/token problem, not this post's fault
+                post["error"] = "Instagram token problem: " + str(e)[:300]
+                save(path, post)
+                log("STOPPING: Instagram rejected the access token —", e)
+                log("Fix: GitHub repo -> Settings -> Secrets -> Actions -> IG_ACCESS_TOKEN (paste only the token)")
+                return 1
             if post["attempts"] < MAX_ATTEMPTS:
                 post["scheduled_at"] = iso(now() + dt.timedelta(minutes=10 * post["attempts"]))
                 log(f"Post {post.get('id')} failed (attempt {post['attempts']}), retrying later: {e}")
