@@ -7,11 +7,15 @@
   "caption": "Closing your recent apps might be hurting your phone.\n\nModern Android is designed to keep RAM mostly full with frozen caches.\nWhen you force-close an app, your phone has to reload everything from scratch the next time you open it.\nThat sudden CPU spike uses extra battery.\n\nLeave them in memory unless an app is genuinely frozen.\nSave this tip for your battery health.\n\n#androidtips #techtips #budgetphone #phonebattery #androidhacks",
   "share_to_feed": true,
   "scheduled_at": "2026-12-08T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-05T03:16:13Z",
   "source": "autopilot",
   "format": "reel",
   "topic": "android-ram-myth",
-  "pillar": "Phone/app tips for everyday users"
+  "pillar": "Phone/app tips for everyday users",
+  "ig_media_id": "18167805820498618",
+  "permalink": "https://www.instagram.com/reel/DgsQNIcNDYi/",
+  "published_at": "2026-12-08T14:48:01Z",
+  "error": null
 }
