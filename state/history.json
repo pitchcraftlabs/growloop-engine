@@ -48,5 +48,10 @@
     "date": "2026-12-14",
     "format": "spotlight",
     "topic": "kriya-voice-assistant-intro"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "reel",
+    "topic": "bluetooth-audio-lag"
   }
 ]
