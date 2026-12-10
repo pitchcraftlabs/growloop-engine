@@ -12,11 +12,15 @@
   "caption": "A simple offline game has no business knowing your live GPS location.\n\nMany mobile games ask for invasive permissions just to feed ad tracking networks in the background.\nThat slows down your phone and drains battery while you play.\n\nSwipe through to see 4 permissions you can safely revoke today.\nOur upcoming puzzle game Spark Chain requires zero invasive permissions—play offline anytime.\n\nJoin our closed beta via the link in bio.\n\n#androidtips #mobilegaming #privacytips #indiegamedev",
   "share_to_feed": true,
   "scheduled_at": "2026-12-10T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-05T03:17:02Z",
   "source": "autopilot",
   "format": "carousel",
   "topic": "sketchy-game-permissions",
-  "pillar": "Phone/app tips for everyday users"
+  "pillar": "Phone/app tips for everyday users",
+  "ig_media_id": "18128594203916251",
+  "permalink": "https://www.instagram.com/p/Dgxc2ULjpfp/",
+  "published_at": "2026-12-10T15:14:20Z",
+  "error": null
 }
