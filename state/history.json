@@ -53,5 +53,10 @@
     "date": "2026-12-15",
     "format": "reel",
     "topic": "bluetooth-audio-lag"
+  },
+  {
+    "date": "2026-12-17",
+    "format": "carousel",
+    "topic": "hidden-storage-clean"
   }
 ]

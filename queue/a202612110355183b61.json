@@ -1,0 +1,22 @@
+{
+  "id": "a202612110355183b61",
+  "media_type": "CAROUSEL",
+  "media_files": [
+    "ae2b9070c1d0-01.jpg",
+    "ae2b9070c1d0-02.jpg",
+    "ae2b9070c1d0-03.jpg",
+    "ae2b9070c1d0-04.jpg",
+    "ae2b9070c1d0-05.jpg",
+    "ae2b9070c1d0-06.jpg"
+  ],
+  "caption": "Cleaner apps promise miracles but usually just run background ads.\nYour phone already has built-in tools to reclaim gigabytes safely.\nNo sketchy permissions required. No extra battery drain.\nTry these steps next time you see a storage alert.\nSave this guide before you hit your next storage limit.\n\n#androidtips #techtips #budgetphone #cleanstorage",
+  "share_to_feed": true,
+  "scheduled_at": "2026-12-17T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-11T03:55:18Z",
+  "source": "autopilot",
+  "format": "carousel",
+  "topic": "hidden-storage-clean",
+  "pillar": "phone-app-tips"
+}
