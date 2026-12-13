@@ -63,5 +63,10 @@
     "date": "2026-12-18",
     "format": "reel",
     "topic": "charging-while-gaming-lag"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "carousel",
+    "topic": "fix-touch-latency"
   }
 ]
