@@ -7,11 +7,15 @@
   "caption": "Your phone assistant should speak your language and respect your privacy.\nWe built KRIYA to be light, simple, and truly personal.\nOnly your voice unlocks it, with zero intrusive ads.\nBeta coming soon to Android.\nWant early access? Drop your Gmail via link in bio.\n\n#voiceassistant #androidapps #indiedev #productivityapps",
   "share_to_feed": true,
   "scheduled_at": "2026-12-14T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-08T03:13:54Z",
   "source": "autopilot",
   "format": "spotlight",
   "topic": "kriya-voice-assistant-intro",
-  "pillar": "spotlight"
+  "pillar": "spotlight",
+  "ig_media_id": "18153373918575333",
+  "permalink": "https://www.instagram.com/p/Dg7qU0Al6n6/",
+  "published_at": "2026-12-14T14:24:28Z",
+  "error": null
 }
