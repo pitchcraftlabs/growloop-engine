@@ -68,5 +68,10 @@
     "date": "2026-12-19",
     "format": "carousel",
     "topic": "fix-touch-latency"
+  },
+  {
+    "date": "2026-12-21",
+    "format": "question",
+    "topic": "puzzle-combo-vs-physics-landing"
   }
 ]
