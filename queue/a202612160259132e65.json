@@ -1,0 +1,17 @@
+{
+  "id": "a202612160259132e65",
+  "media_type": "REELS",
+  "media_files": [
+    "f993c46aeaac.mp4"
+  ],
+  "caption": "Why does a lightweight mobile game sometimes turn your phone into a toaster?\nMost of the time, an uncapped frame rate is pushing your processor to render redundant frames.\nExcess heat triggers thermal throttling, which leads straight to stuttering and lag.\nCheck your in-game settings and lock the display rate to 60 FPS.\nYour battery lasts longer, and your phone stays cool.\nSave this for your next gaming session.\n\n#mobilegaming #androidgaming #gametips #budgetphone",
+  "share_to_feed": true,
+  "scheduled_at": "2026-12-22T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-16T02:59:13Z",
+  "source": "autopilot",
+  "format": "reel",
+  "topic": "uncapped-framerate-heating",
+  "pillar": "Gamer tips & tricks"
+}
