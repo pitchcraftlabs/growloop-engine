@@ -11,12 +11,13 @@
   ],
   "caption": "Ever tap a button in a fast game and nothing happens?\n\nIt is usually not the game dropping frames. Hidden Android settings and thick screen protectors add tiny delays to your inputs.\n\nA few quick setting tweaks will make your controls feel crisp and instant again.\n\nSave this checklist before your next session.\n\n#mobilegaming #gamertips #androidtips #budgetphone #indiegamedev",
   "share_to_feed": true,
-  "scheduled_at": "2026-12-19T14:00:00Z",
+  "scheduled_at": "2026-12-19T14:33:24Z",
   "status": "QUEUED",
-  "attempts": 0,
+  "attempts": 1,
   "created_at": "2026-12-13T03:58:01Z",
   "source": "autopilot",
   "format": "carousel",
   "topic": "fix-touch-latency",
-  "pillar": "Gamer tips & tricks"
+  "pillar": "Gamer tips & tricks",
+  "error": "The media is not ready to be published. Please wait a moment. (code 9007)"
 }
