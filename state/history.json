@@ -88,5 +88,10 @@
     "date": "2026-12-25",
     "format": "reel",
     "topic": "screen-dimming-light-sensor"
+  },
+  {
+    "date": "2026-12-26",
+    "format": "carousel",
+    "topic": "fix-game-ping-spikes"
   }
 ]

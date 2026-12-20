@@ -1,0 +1,22 @@
+{
+  "id": "a202612200254099e2b",
+  "media_type": "CAROUSEL",
+  "media_files": [
+    "2257e9a1668d-01.jpg",
+    "2257e9a1668d-02.jpg",
+    "2257e9a1668d-03.jpg",
+    "2257e9a1668d-04.jpg",
+    "2257e9a1668d-05.jpg",
+    "2257e9a1668d-06.jpg"
+  ],
+  "caption": "Nothing ruins a clutch moment faster than a 300ms ping spike.\nMost latency spikes aren't your ISP failing—they're your own phone syncing data quietly in the background.\nThese four quick settings keep your connection clean and focused on your game.\nSave this before your next match.\n\n#mobilegaming #androidtips #gamingsetup #mobilegamers",
+  "share_to_feed": true,
+  "scheduled_at": "2026-12-26T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-20T02:54:09Z",
+  "source": "autopilot",
+  "format": "carousel",
+  "topic": "fix-game-ping-spikes",
+  "pillar": "Gamer tips & tricks"
+}
