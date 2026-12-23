@@ -98,5 +98,10 @@
     "date": "2026-12-28",
     "format": "spotlight",
     "topic": "sparkchain-beta-spotlight"
+  },
+  {
+    "date": "2026-12-29",
+    "format": "reel",
+    "topic": "overnight-battery-drain"
   }
 ]
