@@ -12,11 +12,15 @@
   "caption": "You do not always need a faster phone to get smoother gameplay.\nSingle-player games that force an internet connection waste CPU cycles fetching background ads and pinging servers.\nThat constant radio activity generates heat, which leads straight to thermal throttling.\nGoing offline keeps your phone cool and your frame rates steady.\nOur upcoming puzzle game Spark Chain plays completely offline with zero accounts.\nWant to test the closed beta on Google Play? Grab the invite link in our bio.\n\n#mobilegaming #androidgaming #puzzlegames #indiegamedev #androidtips",
   "share_to_feed": true,
   "scheduled_at": "2026-12-24T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-18T03:04:03Z",
   "source": "autopilot",
   "format": "carousel",
   "topic": "offline-gaming-performance",
-  "pillar": "Gamer tips & tricks"
+  "pillar": "Gamer tips & tricks",
+  "ig_media_id": "18356949409254571",
+  "permalink": "https://www.instagram.com/p/DhVZeC1j5lr/",
+  "published_at": "2026-12-24T14:17:27Z",
+  "error": null
 }
