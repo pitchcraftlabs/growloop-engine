@@ -1,0 +1,22 @@
+{
+  "id": "a20261225030006fae7",
+  "media_type": "CAROUSEL",
+  "media_files": [
+    "6726014742cb-01.jpg",
+    "6726014742cb-02.jpg",
+    "6726014742cb-03.jpg",
+    "6726014742cb-04.jpg",
+    "6726014742cb-05.jpg",
+    "6726014742cb-06.jpg"
+  ],
+  "caption": "Stuck on a tricky level? Sometimes you just need to change how you look at the board.\n\nSave these steps for your next puzzle session, and try them out in Spark Chain.\n\nJoin our closed beta via the link in our bio.\n\n#puzzlegames #mobilegaming #androidgames #indiegamedev",
+  "share_to_feed": true,
+  "scheduled_at": "2026-12-31T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-25T03:00:06Z",
+  "source": "autopilot",
+  "format": "carousel",
+  "topic": "puzzle-solution-logic",
+  "pillar": "Gamer tips & tricks"
+}
