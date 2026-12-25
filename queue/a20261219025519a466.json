@@ -7,11 +7,15 @@
   "caption": "Your screen dims mid-match and it is not a glitch.\n\nWhen you grip your phone in landscape, your thumb usually covers the ambient light sensor near the top bezel. Your phone thinks you walked into a dark room and drops the backlight.\n\nToggle off auto-brightness before hopping into a match so your view stays clear.\n\nSave this for your next gaming session.\n\n#mobilegaming #gamertips #androidtips #mobilegamers",
   "share_to_feed": true,
   "scheduled_at": "2026-12-25T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-19T02:55:19Z",
   "source": "autopilot",
   "format": "reel",
   "topic": "screen-dimming-light-sensor",
-  "pillar": "Gamer tips & tricks"
+  "pillar": "Gamer tips & tricks",
+  "ig_media_id": "17974624488206632",
+  "permalink": "https://www.instagram.com/reel/DhX9FFknTm7/",
+  "published_at": "2026-12-25T14:07:36Z",
+  "error": null
 }
