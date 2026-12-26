@@ -1,0 +1,17 @@
+{
+  "id": "a20261226030053beb9",
+  "media_type": "REELS",
+  "media_files": [
+    "ff374a4f737f.mp4"
+  ],
+  "caption": "That \"+4GB RAM\" setting might be slowing your games down.\n\nVirtual RAM borrows space from your internal flash storage. Real RAM is built for speed, but storage is much slower.\n\nWhen a game swaps assets to slow storage mid-action, you get sudden micro-stutters and frame drops.\n\nIf your phone already has 6GB of real RAM, turn Memory Extension off and reboot.\n\nSave this tip and test if your frame rates feel steadier.\n\n#androidtips #mobilegaming #budgetphone #gamedeveloper",
+  "share_to_feed": true,
+  "scheduled_at": "2027-01-01T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-26T03:00:53Z",
+  "source": "autopilot",
+  "format": "reel",
+  "topic": "virtual-ram-gaming-stutter",
+  "pillar": "Phone/app tips for everyday users"
+}
