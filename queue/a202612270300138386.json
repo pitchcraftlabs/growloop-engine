@@ -1,0 +1,22 @@
+{
+  "id": "a202612270300138386",
+  "media_type": "CAROUSEL",
+  "media_files": [
+    "ca0642610601-01.jpg",
+    "ca0642610601-02.jpg",
+    "ca0642610601-03.jpg",
+    "ca0642610601-04.jpg",
+    "ca0642610601-05.jpg",
+    "ca0642610601-06.jpg"
+  ],
+  "caption": "Higher refresh rates sound great on paper.\nIn real gameplay, an unlocked 90Hz or 120Hz screen often causes micro-stutter if the game runs at 60 FPS.\nMismatched frame timing forces duplicate frames and heats your chip up twice as fast.\nLocking your screen to match your game's actual frame rate keeps motion fluid and battery cool.\nSave this for your next gaming session.\n\n#mobilegaming #androidtips #gamingsetup #budgetphone #indiegamedev",
+  "share_to_feed": true,
+  "scheduled_at": "2027-01-02T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-27T03:00:13Z",
+  "source": "autopilot",
+  "format": "carousel",
+  "topic": "refresh-rate-frame-pacing",
+  "pillar": "Gamer tips & tricks"
+}

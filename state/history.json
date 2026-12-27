@@ -113,5 +113,10 @@
     "date": "2027-01-01",
     "format": "reel",
     "topic": "virtual-ram-gaming-stutter"
+  },
+  {
+    "date": "2027-01-02",
+    "format": "carousel",
+    "topic": "refresh-rate-frame-pacing"
   }
 ]
