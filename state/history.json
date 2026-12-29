@@ -118,5 +118,10 @@
     "date": "2027-01-02",
     "format": "carousel",
     "topic": "refresh-rate-frame-pacing"
+  },
+  {
+    "date": "2027-01-04",
+    "format": "question",
+    "topic": "racing-vs-puzzle-preference"
   }
 ]
