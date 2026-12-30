@@ -123,5 +123,10 @@
     "date": "2027-01-04",
     "format": "question",
     "topic": "racing-vs-puzzle-preference"
+  },
+  {
+    "date": "2027-01-05",
+    "format": "reel",
+    "topic": "battery-saver-game-lag"
   }
 ]

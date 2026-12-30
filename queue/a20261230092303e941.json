@@ -1,0 +1,17 @@
+{
+  "id": "a20261230092303e941",
+  "media_type": "REELS",
+  "media_files": [
+    "1a08852436d5.mp4"
+  ],
+  "caption": "Is your phone stuttering even on low graphics settings?\n\nTurning on Power Saver Mode seems smart when your battery drops, but it intentionally caps processor performance to stretch battery life.\n\nWhen a game needs a sudden burst of power, your CPU stays throttled—causing immediate frame drops and input lag.\n\nKeep power saver off while gaming for smooth performance on budget phones.\n\nSend this to a gaming friend whose screen always stutters!\n\n#androidtips #mobilegaming #budgetphone #gamingtips #indiegamedev",
+  "share_to_feed": true,
+  "scheduled_at": "2027-01-05T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2026-12-30T09:23:03Z",
+  "source": "autopilot",
+  "format": "reel",
+  "topic": "battery-saver-game-lag",
+  "pillar": "Gamer tips & tricks"
+}
