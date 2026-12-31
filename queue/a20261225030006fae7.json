@@ -12,11 +12,15 @@
   "caption": "Stuck on a tricky level? Sometimes you just need to change how you look at the board.\n\nSave these steps for your next puzzle session, and try them out in Spark Chain.\n\nJoin our closed beta via the link in our bio.\n\n#puzzlegames #mobilegaming #androidgames #indiegamedev",
   "share_to_feed": true,
   "scheduled_at": "2026-12-31T14:00:00Z",
-  "status": "QUEUED",
-  "attempts": 0,
+  "status": "PUBLISHED",
+  "attempts": 1,
   "created_at": "2026-12-25T03:00:06Z",
   "source": "autopilot",
   "format": "carousel",
   "topic": "puzzle-solution-logic",
-  "pillar": "Gamer tips & tricks"
+  "pillar": "Gamer tips & tricks",
+  "ig_media_id": "17880030804639062",
+  "permalink": "https://www.instagram.com/p/Dhn2r3OmN_A/",
+  "published_at": "2026-12-31T18:19:13Z",
+  "error": null
 }
