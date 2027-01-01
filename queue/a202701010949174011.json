@@ -1,0 +1,22 @@
+{
+  "id": "a202701010949174011",
+  "media_type": "CAROUSEL",
+  "media_files": [
+    "09b92ff67646-01.jpg",
+    "09b92ff67646-02.jpg",
+    "09b92ff67646-03.jpg",
+    "09b92ff67646-04.jpg",
+    "09b92ff67646-05.jpg",
+    "09b92ff67646-06.jpg"
+  ],
+  "caption": "A lot of online guides tell you to flip Developer Options for faster gaming.\nMost of them do the exact opposite on budget phones.\nToggles like Force 4x MSAA push your GPU past thermal limits, triggering sudden lag spikes.\nSave this guide before you tweak your system settings.\nWhich toggle did an internet guide convince you to turn on?\n\n#mobilegaming #androidtips #gamingsetup #budgetgaming",
+  "share_to_feed": true,
+  "scheduled_at": "2027-01-07T14:00:00Z",
+  "status": "QUEUED",
+  "attempts": 0,
+  "created_at": "2027-01-01T09:49:17Z",
+  "source": "autopilot",
+  "format": "carousel",
+  "topic": "dev-options-gaming-traps",
+  "pillar": "Gamer tips & tricks"
+}

@@ -128,5 +128,10 @@
     "date": "2027-01-05",
     "format": "reel",
     "topic": "battery-saver-game-lag"
+  },
+  {
+    "date": "2027-01-07",
+    "format": "carousel",
+    "topic": "dev-options-gaming-traps"
   }
 ]
